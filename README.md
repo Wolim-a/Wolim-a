@@ -1,10 +1,12 @@
+<img src="assets/banner.png" alt="Full-stack Developer em formação" width="100%">
+
 # Olá, eu sou o Wesley
 
 **Estudante de Engenharia de Computação — Centro Universitário CEUMA**
 
 Apaixonado por resolver problemas reais com tecnologia.  
 Projeto **EntreRedes** premiado entre os **15% melhores do Brasil** no **SEBRAE Supernova**.
-### Mais detalhes no meu portfólio
+#### Veja mais detalhes sobre meus projetos no meu Portfólio
 [Portfólio](https://wolim-a.github.io/Portfolio/)
 
 ---
