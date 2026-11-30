@@ -4,6 +4,8 @@
 
 Apaixonado por resolver problemas reais com tecnologia.  
 Projeto **EntreRedes** premiado entre os **15% melhores do Brasil** no **SEBRAE Supernova**.
+### Mais detalhes no meu portfólio
+[Portfólio](https://wolim-a.github.io/Meu-Repositorio/)
 
 ---
 
